@@ -2,7 +2,7 @@
 
 **Michael M. Ross** · Research preprint · Version 7 · December 23, 2026
 
-[Main paper (PDF, 22 pages)](./brocard_zero_sums_v7.pdf) · [Supplement (PDF, 3 pages)](./brocard_zero_sums_v7_supplement.pdf) · [Numerical checks](#numerical-checks)
+[Main paper (PDF, 22 pages)](https://doi.org/10.5281/zenodo.25585406) · [Supplement (PDF, 3 pages)](https://doi.org/10.5281/zenodo.25585285) · [Numerical checks](#numerical-checks)
 
 How much information about primes in intervals of length $c\sqrt{x}$ can we recover by sampling sums over zeta zeros at just two sequences of points?
 
